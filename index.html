@@ -39,7 +39,7 @@ nav a:hover{color:var(--gold)}
 #burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem;margin-inline-start:auto;cursor:pointer}
 @media(max-width:900px){#burger{display:block}nav{display:none;position:absolute;top:68px;inset-inline:0;background:var(--blue);flex-direction:column;align-items:flex-start;padding:18px 20px}nav.open{display:flex}.mega>div{position:static;display:block;background:none;color:#fff;box-shadow:none;border:0;padding:0 0 0 10px}.mega>div a:hover{background:none;color:var(--gold)}}
 /* hero */
-.slogan{background:#fff;color:var(--blue);text-align:center;padding:16px;font-weight:800;letter-spacing:.05em;border-bottom:5px solid;border-image:linear-gradient(90deg,#0055A4 33.3%,#d9dde4 33.3% 66.6%,#EF4135 66.6%) 1}
+.slogan{position:relative;background:#fff;color:var(--blue);text-align:center;padding:16px;font-weight:800;letter-spacing:.05em;border-bottom:5px solid transparent}.slogan::after{content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);width:110px;height:5px;border-radius:2px;background:linear-gradient(90deg,#0055A4 33.3%,#d9dde4 33.3% 66.6%,#EF4135 66.6%)}
 
 .hero{position:relative;color:#fff;background:linear-gradient(105deg,#071f4d 0%,var(--blue) 55%,#1565c0);overflow:hidden;padding:0}
 .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:30px;min-height:600px}
